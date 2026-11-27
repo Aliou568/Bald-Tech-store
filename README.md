@@ -1,1 +1,1 @@
-# Bald-Tech-store
+# Boutique Bald-Tech-store
